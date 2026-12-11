@@ -13,6 +13,18 @@ The current implementation was developed around a specific ChatGPT DOM structure
 
 The tool produces a structured JSON representation of observed content, including message identities, ordering information, diagnostics and unresolved conflicts.
 
+## Platform compatibility
+
+Version 1.1.3 is designed specifically around the browser-based ChatGPT DOM structure.
+
+Claude, Gemini, Grok, DeepSeek and other conversation platforms are not currently supported.
+
+Native desktop applications, mobile applications and command-line tools such as Codex CLI and Claude Code are outside the scope of this implementation.
+
+Browser compatibility beyond the tested synthetic Chrome environment has not been established.
+
+Technical compatibility does not imply contractual authorization to use the software on a live service.
+
 ## Authorized use
 
 This project is intended for synthetic test environments and other environments where the relevant access and extraction methods are expressly authorized.
