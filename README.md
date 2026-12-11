@@ -25,6 +25,18 @@ This project does not recommend execution against that service under those condi
 
 For real conversations, prioritize the service provider's official export mechanisms or other authorized methods.
 
+## Evaluating the project
+
+Start by reviewing the source code, its assumptions and documented limitations.
+
+For practical evaluation, use a controlled synthetic environment with representative DOM structures and fictional conversation data, or an environment where the relevant access and extraction methods are expressly authorized.
+
+Assess the generated JSON against known test content, paying particular attention to coverage, ordering, diagnostics and unresolved conflicts.
+
+No ready-to-run test environment is included in this release.
+
+Successful evaluation in a synthetic environment does not establish completeness, compatibility or contractual authorization on live services.
+
 ## Limitations
 
 Conversation Exporter:
