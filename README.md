@@ -49,6 +49,26 @@ No ready-to-run test environment is included in this release.
 
 Successful evaluation in a synthetic environment does not establish completeness, compatibility or contractual authorization on live services.
 
+## Configuration options
+
+These options apply to evaluation in synthetic or expressly authorized environments only.
+
+- `maxMs`: maximum capture time budget in milliseconds. The default is 1,800,000 (30 minutes). Accepted values are safe integers from 250 to 3,600,000 (60 minutes), inclusive. A value of `0` is invalid; it does not disable the time limit.
+- `includeSupersededObservations`: optionally retains previously recorded observations that have been superseded. Disabled by default (`false`); set to `true` to retain them. This does not recover variants that were never observed.
+
+Example values for `maxMs`:
+
+| Minutes | Milliseconds |
+| ---: | ---: |
+| 10 | 600000 |
+| 20 | 1200000 |
+| 30 (default) | 1800000 |
+| 40 | 2400000 |
+| 50 | 3000000 |
+| 60 | 3600000 |
+
+Increasing the time budget does not guarantee complete conversation recovery or establish contractual authorization to use the software on a live service.
+
 ## Limitations
 
 Conversation Exporter:
