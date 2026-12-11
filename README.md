@@ -1,0 +1,83 @@
+# Conversation Exporter
+
+Experimental JavaScript tool for preserving conversation content available through a browser's Document Object Model (DOM).
+
+**Version:** 1.1.3  
+**Status:** Experimental
+
+## Overview
+
+Conversation Exporter is an independent open-source project by Arlanza Capital SL exploring the local preservation of conversation content exposed through browser interfaces.
+
+The current implementation was developed around a specific ChatGPT DOM structure. It is not an official export mechanism and may become incompatible with interface changes.
+
+The tool produces a structured JSON representation of observed content, including message identities, ordering information, diagnostics and unresolved conflicts.
+
+## Authorized use
+
+This project is intended for synthetic test environments and other environments where the relevant access and extraction methods are expressly authorized.
+
+Access to conversation content does not necessarily authorize its automated or programmatic extraction.
+
+The contractual assessment conducted for this version reached an unfavorable conclusion regarding execution against the live ChatGPT interface under the standard Business and European individual terms examined.
+
+This project does not recommend execution against that service under those conditions.
+
+For real conversations, prioritize the service provider's official export mechanisms or other authorized methods.
+
+## Limitations
+
+Conversation Exporter:
+
+- Observes content available through the DOM rather than retrieving a complete server-side conversation record.
+- Cannot guarantee complete coverage, chronological ordering or preservation of all message variants.
+- May produce partial results or unresolved conflicts.
+- Records attachment references without recovering the underlying attachment files.
+- Cannot independently verify the overall completeness of an export.
+- Depends on interface structures that may change without notice.
+
+Scrolling may trigger the application's normal loading activity and associated network traffic.
+
+A successfully generated JSON file does not establish that the conversation has been fully recovered.
+
+## Privacy and security
+
+The exporter prepares its output locally in the browser.
+
+The resulting files may contain confidential information, personal data, message identifiers and sensitive conversation content.
+
+Local processing does not eliminate privacy, confidentiality or contractual obligations. Any authorized processing, storage and subsequent disclosure must respect the applicable requirements.
+
+Do not disclose exported conversations, credentials or other sensitive material without the necessary rights and permissions.
+
+## Development and provenance
+
+The software was developed using ChatGPT and Codex under human direction and supervision.
+
+Version 1.1.3 was evaluated through synthetic test scenarios and independent technical review. These results do not establish completeness on live services or contractual authorization to use the exporter against them.
+
+The file `conversation-exporter.js` preserves the reviewed candidate without changes to its contents.
+
+**SHA-256:**
+
+`00621bbe38592c249c0f05979926a80577d40d1f5e6b010197947115f1b9dd5d`
+
+## Independence
+
+Conversation Exporter is not affiliated with, endorsed by or an official product of OpenAI.
+
+References to ChatGPT identify the interface for which the current implementation was developed.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
+Copyright (c) 2026 Arlanza Capital SL
+
+The license applies to the rights legitimately available to the licensor. It does not constitute a claim of exclusive human authorship over all AI-generated material.
+
+The software license is separate from the terms governing access to third-party services and the rights applicable to conversation content.
+
+## Support
+
+This is experimental software. Compatibility, maintenance and future development are not guaranteed.
